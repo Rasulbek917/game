@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/OrbitalFrontier/Scenes/CityToSpaceScene.unity
+    guid: 3e3fc76301b009540b62515c4a47f8bc
+  - enabled: 1
     path: Assets/Scenes/Boot.unity
     guid: f622af9c30752cf408d440f56a0099ca
   - enabled: 1
@@ -44,4 +47,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Spaceship/Spaceship_Wrecked_SD.unity
     guid: 56192440f81d9924b9b27891aa7ec154
+  - enabled: 1
+    path: Assets/OrbitalFrontier/Scenes/StationScene.unity
+    guid: 15f2eb2927f3470383dcccc491045b38
+  - enabled: 1
+    path: Assets/OrbitalFrontier/Scenes/RocketLaunchScene.unity
+    guid: 39edb67659f04adeaa2d61d4d57109d1
   m_configObjects: {}

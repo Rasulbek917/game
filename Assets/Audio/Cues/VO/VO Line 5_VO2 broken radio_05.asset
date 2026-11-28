@@ -15,10 +15,10 @@ MonoBehaviour:
   Clip: {fileID: 8300000, guid: 4eae07f648f108843b40af7bf1132c71, type: 3}
   Subtitles:
   - Time: 2.5
-    Text: There's a secure shell terminal, there. Just where you are.
+    Text: Siz turgan joyda himoyalangan terminal bor.
   - Time: 6.5
-    Text: Put in the coordinates, and get us to the landing site.
+    Text: Koordinatalarni kiriting va bizni qo'nish joyiga olib boring.
   - Time: 9.8
-    Text: You have to get us out of here now!
+    Text: Bizni hoziroq bu yerdan olib chiqing!
   - Time: 12.5
     Text: 

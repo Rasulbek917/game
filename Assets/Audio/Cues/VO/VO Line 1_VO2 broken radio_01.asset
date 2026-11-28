@@ -16,10 +16,10 @@ MonoBehaviour:
   CueSourceIndex: 0
   Subtitles:
   - Time: 0
-    Text: Come in, Baker. Can you hear me?
+    Text: Beyker, eshityapsizmi? Javob bering.
   - Time: 3
-    Text: I hope you made it safely down there, I hope you can hear me.
+    Text: Omon yetib borgan bo'lsangiz kerak. Meni eshityapsizmi?
   - Time: 7
-    Text: I can't hear anything the whole system's busted.
+    Text: Hech narsa eshitmayapman, butun tizim ishdan chiqqan.
   - Time: 10
     Text: 

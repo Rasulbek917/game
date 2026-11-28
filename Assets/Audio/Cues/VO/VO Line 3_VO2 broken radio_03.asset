@@ -15,6 +15,6 @@ MonoBehaviour:
   Clip: {fileID: 8300000, guid: 4f95dce2a5b002d4c939a3d48891b845, type: 3}
   Subtitles:
   - Time: 0
-    Text: There you are! I see you in the monitor now.
+    Text: Mana siz! Endi sizni ekranda ko'ryapman.
   - Time: 3
     Text: 

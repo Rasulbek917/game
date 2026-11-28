@@ -79,7 +79,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Screen % (F2)
+  m_Text: Ekran % (F2)
 --- !u!1 &2659683121249329319
 GameObject:
   m_ObjectHideFlags: 0
@@ -159,7 +159,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Anti-Aliasing (F1)
+  m_Text: Qirralarni tekislash (F1)
 --- !u!1 &2659683121443138776
 GameObject:
   m_ObjectHideFlags: 0
@@ -319,7 +319,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Upsampling Debug
+  m_Text: Tasvir kattalashtirish sinovi
 --- !u!1 &2659683121960700070
 GameObject:
   m_ObjectHideFlags: 0
@@ -482,7 +482,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Upsampling (F3)
+  m_Text: Tasvirni kattalashtirish (F3)
 --- !u!1 &2659683122694614445
 GameObject:
   m_ObjectHideFlags: 0

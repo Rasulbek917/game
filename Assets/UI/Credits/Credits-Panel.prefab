@@ -187,7 +187,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
       Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
-  m_text: Credits Panel Title
+  m_text: Ijodkorlar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c0e7210a9c7afbc4ca4da9f095376e73, type: 2}
   m_sharedMaterial: {fileID: 8932208077977238457, guid: c0e7210a9c7afbc4ca4da9f095376e73,
@@ -365,7 +365,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
       Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
-  m_text: 'Name LastName
+  m_text: 'Ism Familiya
 
     Other LastName
 

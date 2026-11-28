@@ -16,6 +16,6 @@ MonoBehaviour:
   CueSourceIndex: 1
   Subtitles:
   - Time: 0
-    Text: 'AI : Immediate evacuation : Proceed to the tenders'
+    Text: 'Tizim: Zudlik bilan evakuatsiya qiling, qutqaruv kemalariga boring.'
   - Time: 2
     Text: 

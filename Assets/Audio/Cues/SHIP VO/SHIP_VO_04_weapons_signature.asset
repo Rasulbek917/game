@@ -16,6 +16,6 @@ MonoBehaviour:
   CueSourceIndex: 1
   Subtitles:
   - Time: 0
-    Text: 'AI : Multiple weapon signatures detected.'
+    Text: 'Tizim: Bir nechta qurol belgisi aniqlandi.'
   - Time: 2
     Text: 

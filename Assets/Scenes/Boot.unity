@@ -369,7 +369,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Open-source project, made with Unity
+  m_text: Unity yordamida yaratilgan ochiq kodli loyiha
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c0e7210a9c7afbc4ca4da9f095376e73, type: 2}
   m_sharedMaterial: {fileID: 8932208077977238457, guid: c0e7210a9c7afbc4ca4da9f095376e73,
@@ -859,7 +859,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Play Demo
+  m_text: O'yinni boshlash
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,
@@ -1617,10 +1617,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "This is a Unity demo scene showcasing high-end visual effects using Unity
-    High Definition Render Pipeline (HDRP) and VFX Graph.\r\n\r\nIt is primarily
-    intended as a learning resource for game developers, artists, or even technology
-    enthusiasts. \r\n\n"
+  m_text: "Bu kosmik kema o'yini Unity HDRP va vizual effektlar yordamida yaratilgan.\n\n
+    Stansiyadagi vazifalarni bajaring, so'ng Falcon 9 raketasini uchiring.\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0a01b24d26159bc449295dfdf3b7b6c5, type: 2}
   m_sharedMaterial: {fileID: 7883544258556888897, guid: 0a01b24d26159bc449295dfdf3b7b6c5,
@@ -1848,7 +1846,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Download Project
+  m_text: Loyihani yuklab olish
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,

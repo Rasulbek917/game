@@ -16,6 +16,6 @@ MonoBehaviour:
   CueSourceIndex: 1
   Subtitles:
   - Time: 0
-    Text: 'AI : Warning'
+    Text: 'Tizim: Ogohlantirish!'
   - Time: 2
     Text: 

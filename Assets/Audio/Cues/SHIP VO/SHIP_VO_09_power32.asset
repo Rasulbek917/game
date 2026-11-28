@@ -16,6 +16,6 @@ MonoBehaviour:
   CueSourceIndex: 1
   Subtitles:
   - Time: 0
-    Text: 'AI : Power down to 32%'
+    Text: 'Tizim: Quvvat 32% ga tushdi.'
   - Time: 2
     Text: 

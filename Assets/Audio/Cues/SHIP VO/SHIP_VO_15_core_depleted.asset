@@ -16,6 +16,6 @@ MonoBehaviour:
   CueSourceIndex: 1
   Subtitles:
   - Time: 0
-    Text: 'AI : Core energy depleted'
+    Text: 'Tizim: Reaktor quvvati tugadi.'
   - Time: 2
     Text: 

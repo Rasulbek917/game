@@ -251,9 +251,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: '- Subtitles are set in one line but can also wrap to another
-
-    line. That''s it.'
+  m_Text: 'Subtitr matni kerak bo‘lsa keyingi qatorga o‘tadi.'
 --- !u!1 &4516026727546800706
 GameObject:
   m_ObjectHideFlags: 0
@@ -394,9 +392,7 @@ MonoBehaviour:
       m_Calls: []
     m_TypeName: UnityEngine.UI.MaskableGraphic+CullStateChangedEvent, UnityEngine.UI,
       Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
-  m_text: '- Subtitles are set in one line but can also wrap to another
-
-    line. That''s it.'
+  m_text: 'Subtitr matni kerak bo‘lsa keyingi qatorga o‘tadi.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 050dec706a31c654881c2d8745d8801a, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: 050dec706a31c654881c2d8745d8801a,

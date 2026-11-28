@@ -186,7 +186,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\xA9 2018-2021 Unity Technologies ApS - All Rights Reserved."
+  m_text: "\xA9 2018-2021 Unity Technologies ApS — Barcha huquqlar himoyalangan."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 939074eca7ebd194bbf8ff214756ff9b, type: 2}
   m_sharedMaterial: {fileID: -7315666835730359850, guid: 939074eca7ebd194bbf8ff214756ff9b,

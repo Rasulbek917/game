@@ -16,6 +16,6 @@ MonoBehaviour:
   CueSourceIndex: 1
   Subtitles:
   - Time: 0
-    Text: 'AI : Shield taking damage'
+    Text: 'Tizim: Himoya qalqoni zararlanmoqda.'
   - Time: 2
     Text: 

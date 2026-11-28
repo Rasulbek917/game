@@ -159,12 +159,11 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'F7  Toggle this UI
+  m_Text: 'F7 — bu oynani yoqish yoki o‘chirish
 
-    (I) : Play | (U): Stop  | (P) : Pause | (J) : Reinit | (K) : Step
+    (I) — Boshlash | (U) — To‘xtatish | (P) — Pauza | (J) — Qayta boshlash | (K) — Qadam
 
-    (L) : Toggle Visible | (PgUp/PgDown) : Navigate | (+ Shift) to apply for all |
-    (M) Change Sorting'
+    (L) — Ko‘rsatish | (PgUp/PgDown) — Tanlash | (Shift) — Barchasiga qo‘llash'
 --- !u!1 &5477026515528790423
 GameObject:
   m_ObjectHideFlags: 0
@@ -289,7 +288,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: VFX DEBUG
+  m_Text: VIZUAL EFFEKT SINOVI
 --- !u!1 &7902058985214873058
 GameObject:
   m_ObjectHideFlags: 0
@@ -368,7 +367,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: VisualEffect Debug
+  m_Text: Vizual effekt sinovi
 --- !u!1 &8396437809903073516
 GameObject:
   m_ObjectHideFlags: 0

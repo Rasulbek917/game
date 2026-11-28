@@ -314,7 +314,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Go Back
+  m_text: Orqaga
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,
@@ -675,7 +675,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Upscaling Method
+  m_Text: Tasvirni kattalashtirish usuli
 --- !u!1 &7504417660663017592
 GameObject:
   m_ObjectHideFlags: 0
@@ -755,7 +755,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: 'Apply
+  m_Text: 'Qo‘llash
 
 '
 --- !u!1 &7736883890217530665
@@ -1174,7 +1174,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Options
+  m_Text: Sozlamalar
 --- !u!1 &8376766425176130929
 GameObject:
   m_ObjectHideFlags: 0
@@ -1254,7 +1254,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Option A
+  m_Text: A varianti
 --- !u!1 &8376766425595766844
 GameObject:
   m_ObjectHideFlags: 0
@@ -1778,7 +1778,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: Option A
+  m_Text: A varianti
 --- !u!1 &8376766426361137807
 GameObject:
   m_ObjectHideFlags: 0

@@ -950,7 +950,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Benchmark
+  m_text: Samaradorlik sinovi
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,
@@ -1494,27 +1494,7 @@ MonoBehaviour:
     m_HorizontalOverflow: 0
     m_VerticalOverflow: 0
     m_LineSpacing: 1
-  m_Text: "Damn, you just found my Secret Stash of Thanks! \n\nI wanted to fill this
-    safe space with a lot of thanks for the awesome people I've been working with
-    at unity for these awesome 6 years.  So many people here at Project VFX Demo
-    without any kind of order, thank you @sebastien, @julienf, all HDRP and VFX Graph
-    crew, QA folks either from Paris, and Vilnus! All myTechArt peers that did take
-    part in the adventure:  @alix.michel, @vlad, @xiaoxi, Chad Foxglove, Laurent
-    Harduin. @vess, @silvia and the demoteam crew that did help us land the first
-    fake game footage, also our contractors Paul, Jaime, and Sergey. Audio team for
-    the awesome ambience.\n\nAlso kudos for all the people who helped me keep this
-    project up and running for so many years and versions, @mathieu, @nancy.larue,
-    @mikelee, and Arisa Scott for all the marketing, kind words and praise. @qa-gfx-hdrp,
-    @vlad and also all the people who helped me implement new features @kleber.garcia,
-    @francescoc, @antoinel, Jennifer Deslandes, @alex.vazquez. And finally @thomashourdel
-    and @petera for the help bringing this to steamworks.\n\nOfc, all Techart from
-    Paris Team, the WE, IT and all mates I've been checking in with everyday, for
-    your good mood, at all times and all your support even when I was down. Thank
-    you for everything, mates! \n\nAlso wanted to thank my wife Claire and my wonderful
-    son Andy for all the everyday love, support and care. \n\nFinally I also wanted
-    to thank every one of you players, and game developers, enthusasts, who did put
-    hands on the demo project, enjoyed it, hated it, and returned so many valuable
-    feedback.\n\nYours truly,\nThomas"
+  m_Text: "Ushbu kosmik kema namoyishini yaratgan Unity Technologies jamoasiga, grafik va ovoz ustalariga, sinovchilar hamda qo‘llab-quvvatlagan barcha insonlarga rahmat.\n\nLoyiha muallifi: Thomas."
 --- !u!222 &382746054
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -1581,7 +1561,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Spaceship
+  m_text: Kosmik kema
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6ff51160ad1889b4396be05fd0378e08, type: 2}
   m_sharedMaterial: {fileID: 1798458587133358132, guid: 6ff51160ad1889b4396be05fd0378e08,
@@ -2072,7 +2052,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Start
+  m_text: O'yinni boshlash
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,
@@ -2100,10 +2080,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 47
-  m_fontSizeBase: 47
+  m_fontSize: 26
+  m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
@@ -3018,7 +2998,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Options
+  m_text: Sozlamalar
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,
@@ -3046,10 +3026,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 47
-  m_fontSizeBase: 47
+  m_fontSize: 26
+  m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
@@ -5867,7 +5847,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Visual Effect Graph Demo
+  m_text: Vizual effektlar namoyishi
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c0e7210a9c7afbc4ca4da9f095376e73, type: 2}
   m_sharedMaterial: {fileID: 8932208077977238457, guid: c0e7210a9c7afbc4ca4da9f095376e73,
@@ -5898,7 +5878,7 @@ MonoBehaviour:
   m_fontSize: 32
   m_fontSizeBase: 32
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
@@ -6153,7 +6133,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Exit
+  m_text: Chiqish
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b52ccbb8131626140938baa3e65f587e, type: 2}
   m_sharedMaterial: {fileID: 1732041503960583706, guid: b52ccbb8131626140938baa3e65f587e,
@@ -6181,10 +6161,10 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 47
-  m_fontSizeBase: 47
+  m_fontSize: 26
+  m_fontSizeBase: 26
   m_fontWeight: 400
-  m_enableAutoSizing: 0
+  m_enableAutoSizing: 1
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
